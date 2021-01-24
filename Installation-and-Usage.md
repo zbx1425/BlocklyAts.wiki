@@ -1,3 +1,7 @@
+## Target Audience
+This tool is helpful when you need to create a plugin for a minor but special function.
+This tool is not optimized for creating plugins on large scale, and one may find it difficult to use when implementing complex functionality. In that circumstance, programming in C++/C#, or using a general plugin will still be the best way to achieve the goal.
+
 ## Prerequisite
 - **Mandatory:** Microsoft .NET Framework 4.6.2 or above ([Click to download](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net48-web-installer))
 - *Strongly Recommended:* Microsoft Edge WebView2 Runtime ([Click to download](https://go.microsoft.com/fwlink/p/?LinkId=2124703))
