@@ -4,7 +4,7 @@
 - Microsoft Visual Studio is **not required**. BlocklyAts does not rely on it to compile DLLs.
 
 ## Installation
-Download [BlocklyAts.zip](https://hub.fastgit.org/zbx1425/BlocklyAts/releases/download/1.0.5.1/BlocklyAts.zip), and extract its contents to a place of your convenience. No installation is required.  
+Download [BlocklyAts.zip](https://hub.fastgit.org/zbx1425/BlocklyAts/releases/latest/download/BlocklyAts.zip), and extract its contents to a place of your convenience. No installation is required.  
 Make sure the program has the permission to write into its installation directory (Don't put it into Program Files)
 
 Linux/MacOS support is currently WIP.
