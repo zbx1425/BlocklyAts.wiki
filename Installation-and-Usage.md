@@ -18,6 +18,7 @@ Linux/MacOS support is currently WIP.
 - You can find an example project inside the "example" folder.
 - Shift+0~9 is a shortcut key for opening the toolbox.
 - Always assign a value to all your variables in the "when plugin loads" event.
+- **Please read [this article](https://github.com/zbx1425/BlocklyAts/wiki/Important-Tips)** for more important tips about the internal implementations and frequent problems in BlocklyAts and the BVE ATS plugin interface.
 
 ## Troubleshooting
 If you encountered "is not modern enough for BlocklyATS to run" error message, or experienced some lag, please try downloading Microsoft Edge WebView2 Runtime listed above.
